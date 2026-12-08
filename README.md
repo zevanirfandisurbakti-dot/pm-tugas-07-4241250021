@@ -24,12 +24,10 @@ Planner Tugas Kuliah adalah aplikasi Flutter untuk mencatat tugas, mengatur teng
 ## Tangkapan Layar
 
 Belum ada file tangkapan layar di proyek ini. Setelah mengambil screenshot setiap halaman dari Chrome, simpan sebagai:
+<img width="1910" height="901" alt="image" src="https://github.com/user-attachments/assets/cdb74d7b-2478-47e5-ad50-88da9e1673d7" />
+<img width="1913" height="908" alt="image" src="https://github.com/user-attachments/assets/97b78dba-a468-4f0d-9902-1331971b9a1f" />
+<img width="1912" height="897" alt="image" src="https://github.com/user-attachments/assets/4b035dc8-1ca2-4aaf-b882-8ba462ccb334" />
 
-- `screenshots/daftar.png`
-- `screenshots/form.png`
-- `screenshots/statistik.png`
-
-Kemudian tambahkan gambar-gambar tersebut ke bagian ini.
 
 ## Pengelolaan State
 
